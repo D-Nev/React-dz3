@@ -1,0 +1,24 @@
+.header {
+    background: linear-gradient(90deg, #5c2a0c, #8b4513);
+    color: #ffeec9;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.header-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.header-title {
+    font-size: 24px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.header-subtitle {
+    font-size: 15px;
+    opacity: 0.9;
+}

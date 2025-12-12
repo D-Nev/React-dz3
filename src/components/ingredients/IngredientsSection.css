@@ -1,0 +1,18 @@
+.ingredients {
+    background: rgba(255, 248, 235, 0.96);
+    border-radius: 18px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+}
+
+.ingredients-title {
+    font-size: 20px;
+    color: #5c2a0c;
+    margin-bottom: 10px;
+}
+
+.ingredients-list {
+    list-style: none;
+    padding-left: 0;
+}

@@ -1,0 +1,16 @@
+.ingredient-item {
+    display: flex;
+    gap: 10px;
+    padding: 4px 0;
+    font-size: 15px;
+    color: #3b2a19;
+}
+
+.ingredient-amount {
+    min-width: 110px;
+    font-weight: 600;
+}
+
+.ingredient-name {
+    flex: 1;
+}
